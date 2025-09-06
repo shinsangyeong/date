@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>date</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/layout.js" defer></script>
+
+
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <div class="header-inner">
+                <div class="top">
+                  <h1 class="logo"><a href="#"><img
+                              src="https://cgv.co.kr/_next/image?url=https%3A%2F%2Fcdn.cgv.co.kr%2Fcgvpomscontent%2Fstatic%2Fpublic%2Fimages%2Fmco%2Flogo%2Flogo_cgv.png&w=256&q=75"
+                              alt="로고"></a></h1>
+                  <div class="btn-icon">
+                      <button class="btn ticket">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                  d="M23 10V9C23 5 22 4 18 4H6C2 4 1 5 1 9V9.5C2.38 9.5 3.5 10.62 3.5 12C3.5 13.38 2.38 14.5 1 14.5V15C1 19 2 20 6 20H18C22 20 23 19 23 15C21.62 15 20.5 13.88 20.5 12.5"
+                                  stroke="#242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path
+                                  d="M8.25 20L8.25 18C8.25 17.5858 8.58579 17.25 9 17.25C9.41421 17.25 9.75 17.5858 9.75 18L9.75 20C9.75 20.4142 9.41421 20.75 9 20.75C8.58579 20.75 8.25 20.4142 8.25 20ZM8.25 14L8.25 10C8.25 9.58579 8.58579 9.25 9 9.25C9.41421 9.25 9.75 9.58579 9.75 10L9.75 14C9.75 14.4142 9.41421 14.75 9 14.75C8.58579 14.75 8.25 14.4142 8.25 14ZM8.25 6L8.25 4C8.25 3.58579 8.58579 3.25 9 3.25C9.41421 3.25 9.75 3.58579 9.75 4L9.75 6C9.75 6.41421 9.41421 6.75 9 6.75C8.58579 6.75 8.25 6.41421 8.25 6Z"
+                                  fill="#242424"></path>
+                          </svg>
+                      </button>
+                      <button class="btn alarm"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                              xmlns="http://www.w3.org/2000/svg">
+                              <path aria-hidden="true" d="M12 2V3" stroke="#242424" stroke-width="1.5" stroke-linecap="round"
+                                  stroke-linejoin="round"></path>
+                              <path aria-hidden="true" d="M15 19C15 20.6569 13.6569 22 12 22C10.3431 22 9 20.6569 9 19"
+                                  stroke="#242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path aria-hidden="true"
+                                  d="M19 19V9.83333C19 6.61167 15.866 4 12 4C8.134 4 5 6.61167 5 9.83333M5 19V13.5"
+                                  stroke="#242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path aria-hidden="true" d="M3 19H21" stroke="#242424" stroke-width="1.5" stroke-linecap="round"
+                                  stroke-linejoin="round"></path>
+                          </svg></button>
+                      <button class="btn search"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                              xmlns="http://www.w3.org/2000/svg">
+                              <path aria-hidden="true"
+                                  d="M11 3C15.4211 3 19 6.57895 19 11C19 15.4211 15.4211 19 11 19C6.57895 19 3 15.4211 3 11C3 7.88421 4.77684 5.18947 7.37895 3.86737"
+                                  stroke="#242424" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path aria-hidden="true" d="M21 21L17 17" stroke="#242424" stroke-width="1.5"
+                                  stroke-linecap="round" stroke-linejoin="round"></path>
+                          </svg></button>
+                  </div>
+                </div>
+                <div class="bottom">
+                  <div class="swiper tab-menu">
+                    <ul class="swiper-wrapper">
+                      <li class="swiper-slide"><a href="#" data-idx="0" class="active"><img src="./assets/img/tab-menu/img01.webp" alt=""><span>연애</span></a></li>
+                      <li class="swiper-slide"><a href="#" data-idx="1"><img src="./assets/img/tab-menu/img02.webp" alt=""><span>이벤트/혜택</span></a></li>
+                      <li class="swiper-slide"><a href="#" data-idx="2">액티비티</a></li>
+                    </ul>
+                  </div>
+                </div>
+            </div>
+        </header>
+        <main class="container">
+          <!-- <div class="inner"></div> -->
+            <!-- 탭 콘텐츠 -->
+            <section class=" wrap-tab">
+              <div class="tab on" id="tab1">
+                <h2 class="blind">1번 콘텐츠 (영화)</h2>
+
+                <div class="swiper sub-tab-menu">
+                  <ul class="swiper-wrapper">
+                    <li class="swiper-slide"><a href="#" data-subidx="0" class="active">연애차트</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="1">빠른상담</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">이상형찾기</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">데이터폼 작성</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">서비스체험</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">Only</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                    <li class="swiper-slide"><a href="#" data-subidx="2">추천</a></li>
+                  </ul>
+                </div>
+            
+                <!-- 서브 탭 콘텐츠 -->
+                <div class="wrap-sub-tab">
+                  <div class="sub-tab on" id="subtab1">
+                    <section class="sc-visual">
+                      <h2 class="blind">메인이미지</h2>
+                      <div class="swiper">
+                          <ul class="swiper-wrapper">
+                              <li class="swiper-slide" data-dirction="rl">
+                                  <a href="">
+                                      <img src="./assets/img/sec01/slide_01.webp" alt>
+                                      <div class="text-area">
+                                          <h3>우아한형제들이 알고 싶다</h3>
+                                          <p class="text-wrap">
+                                              <span>배달의민족에게</span>
+                                              <span class="motion">
+                                                  <span class="char">행</span>
+                                                  <span class="char">복</span>
+                                                  <span class="char">이</span>
+                                                  <span class="char">이</span>
+                                                  <span class="char">란</span>
+                                                  <span class="char">?</span>
+                                              </span>
+                                          </p>
+                                          <span class="text">회사소개 ></span>
+                                      </div>
+                                  </a>
+                              </li>
+                              <li class="swiper-slide" data-dirction="lr">
+                                  <a href="">
+                                      <img src="./assets/img/sec01/slide_02.webp" alt>
+                                      <div class="text-area">
+                                          <h3>우아한형제들이 알고 싶다</h3>
+                                          <p class="text-wrap">
+                                              <span>배민다움이</span>
+                                              <span class="motion">
+                                                  <span class="char">뭐</span>
+                                                  <span class="char">예</span>
+                                                  <span class="char">요</span>
+                                                  <span class="char">?</span>
+                                              </span>
+                                          </p>
+                                          <span class="text">회사소개 ></span>
+                                      </div>
+                                  </a>
+                              </li>
+                              <li class="swiper-slide" data-dirction="tb">
+                                  <a href="">
+                                    <img src="./assets/img/sec01/slide_01.webp" alt>
+                                      <div class="text-area">
+                                          <h3>우아한형제들이 알고 싶다</h3>
+                                          <p class="text-wrap">
+                                              <span>뭐 새로운 소식</span>
+                                              <span class="motion">
+                                                  <span class="char">없</span>
+                                                  <span class="char">나</span>
+                                                  <span class="char">요</span>
+          
+          
+                                                  <span class="char">?</span>
+                                              </span>
+                                          </p>
+                                          <span class="text">회사소개 ></span>
+                                      </div>
+                                  </a>
+                              </li>
+                              <li class="swiper-slide" data-dirction="bt">
+                                  <a href="">
+                                    <img src="./assets/img/sec01/slide_02.webp" alt>
+                                      <div class="text-area">
+                                          <h3>우아한형제들이 알고 싶다</h3>
+                                          <p class="text-wrap">
+                                              <span>나도 누군가에게</span>
+                                              <span class="motion">
+                                                  <span class="char">회</span>
+                                                  <span class="char">사</span>
+                                                  <span class="char">다</span>
+                                                  <span class="char">?</span>
+                                              </span>
+                                          </p>
+                                          <span class="text">회사소개 ></span>
+                                      </div>
+                                  </a>
+                              </li>
+                          </ul>
+                          <div class="pagination">
+                          </div>
+                      </div>
+                  </section>
+                  <div class="contents">
+                  <section class="sc-text" >
+                    <h2 class="blind">텍스트</h2>
+                    <div class="title-box">
+                            <div class="group">
+                                <div class="text1">
+                                    <strong>성실</strong>
+                                    <span>하게 임해서</span>
+                                </div>
+                                <div class="text2">
+                                    <strong>성과로</strong>
+                                    <span>보여주고</span>
+                                </div>
+                                <div class="text3">
+                                    <strong>성공</strong>
+                                    <span>시켜드립니다</span>
+                                </div>
+                            </div>
+                            <h3 class="text4">메디코어솔루션과 함께 시작한 연인은 모두 성공했습니다.</h3>
+                    </div>
+                </section>
+                    <!--  -->
+                      <h3 class="blind"></h3>
+                      <div class="move swiper">
+                        <ul class="prd-git initlist swiper-wrapper">
+                          <li class="prd-item swiper-slide">
+                            <div class="thumb">
+                              <img src="./assets/img/sec01/img00.jpg" alt class="prd-img">
+                            </div>
+                            <div class="text-box">
+                              <p class="title">오늘의 타로!</p>
+                              <span>오늘 하루는 어떨까?</span>
+                              <div class="price">
+                                <span class="curr">49,000원</span>
+                                <s class="ori">98,000</s>
+                                <strong class="sale">50%</strong>
+                              </div>
+                            </div>
+                          </li>
+                          <li class="prd-item swiper-slide">
+                            <div class="thumb">
+                              <img src="./assets/img/sec01/img01.jpg" alt class="prd-img">
+                
+                            </div>
+                            <div class="text-box">
+                              <p class="love-text">💖 오늘 나의 데이트 스타일은?</p>
+                              <span class="tag">#연애운 #오늘의로맨스</span>
+                          
+                            </div>
+                          </li>
+                          <li class="prd-item swiper-slide">
+                            <div class="thumb">
+                              <img src="./assets/img/sec01/img01.jpg" alt class="prd-img">
+                            </div>
+                            <div class="text-box">
+                              <p class="title">나는 무엇을 잘할까?</p>
+                              <span>나만 갖고 있는 무기는?</span>
+                              <div class="price">
+                                <span class="curr">49,000원</span>
+                                <s class="ori">98,000</s>
+                                <strong class="sale">50%</strong>
+                              </div>
+                            </div>
+                          </li>
+                          <li class="prd-item swiper-slide">
+                            <div class="thumb">
+                              <img src="./assets/img/sec01/img01.jpg" alt class="prd-img">
+                            </div>
+                            <div class="text-box">
+                              <p class="title">주변사람들이 도와줄까요?</p>
+                              <span>지금 하는 일의 결과는?</span>
+                              <div class="price">
+                                <span class="curr">49,000원</span>
+                                <s class="ori">98,000</s>
+                                <strong class="sale">50%</strong>
+                              </div>
+                            </div>
+                          </li>
+                          <li class="prd-item swiper-slide">
+                            <div class="thumb">
+                              <img src="./assets/img/sec01/img01.jpg" alt class="prd-img">
+                            </div>
+                            <div class="text-box">
+                              <p class="title">[1+1]에어쿨링 지니 시그니처 레깅스 </p>
+                              <div class="price">
+                                <span class="curr">49,000원</span>
+                                <s class="ori">98,000</s>
+                                <strong class="sale">50%</strong>
+                              </div>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                      <a href="" class="link-more">
+                        <span>더보기</span>
+                      </a>
+                
+                      <!-- <section class="sc-search">
+                              <div>
+                                <h2>무엇을 찾고 계신가요?</h2>
+                              </div>
+                
+                            </section>
+                
+                            <div class="card-layout">
+                              <h2 class="component-title">
+                                <button type="button" class="title-link">
+                                  <span class="title-text" style="color: rgb(18, 18, 18);">무엇을 찾고 계신가요?</span>
+                                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path aria-hidden="true" d="M5 2L10 7L5 12" stroke="#121212" stroke-width="1.8" stroke-linecap="round"></path>
+                                  </svg>
+                                </button>
+                              </h2>
+                              <div class="mainSearch_container__lVGl1">
+                                <div class="mainSearch_searchArea__V_wcJ">
+                                  <input placeholder="" class="mainSearch_mainSearchInput__mv3a4" ria-label="검색어" maxlength="30" type="text" value="">
+                                  <div>
+                                    <button type="button" class="mainSearch_searchBanner__xyb97 mainSearch_active__n6z6_">
+                                      <img alt="" loading="lazy" width="160" height="100" decoding="async" data-nimg="1" src="https://adimg.cgv.co.kr/images/202508/nobody2/160x100.png" style="color: transparent;"><span><b
+                                          class="mainSearch_defaultKeyword__1483q">노바디2</b>를 검색해보세요</span></button><button type="button"
+                                      class="mainSearch_srhBtn__sG3t9">
+                                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <g aria-hidden="true">
+                                          <circle cx="8.90039" cy="8.90039" r="7" stroke="#242424" stroke-width="1.8"></circle>
+                                          <path d="M13.8496 13.8496L17.7387 17.7387" stroke="#242424" stroke-width="1.8" stroke-linecap="round">
+                                          </path>
+                                        </g>
+                                        <defs aria-hidden="true">
+                                          <clipPath>
+                                            <rect width="20" height="20" fill="white"></rect>
+                                          </clipPath>
+                                        </defs>
+                                      </svg><span class="voice-only">검색하기</span></button></div>
+                                </div>
+                                <div class="mainSearch_buttonArea__qy6jH">
+                                  <button type="button" class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ"
+                                    style="background: rgb(255, 238, 83);"><span class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34"
+                                        height="34" decoding="async" data-nimg="1"
+                                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0707/468076e7668244c5ac7c9e3e87860923.png"
+                                        style="color: transparent;"></span>팝콘주문</button>
+                                   <button type="button" class="mainSearch_searchBtn__iCaDr "
+                                    style="background: rgb(255, 194, 175);">VIP라운지</button><button type="button"
+                                    class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ" style="background: rgb(255, 194, 175);"><span
+                                      class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34" height="34" decoding="async"
+                                        data-nimg="1"
+                                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0709/bcc68c4ea5a24bfd93a0f099832dcf21.png"
+                                        style="color: transparent;"></span>경품 이벤트 </button><button type="button"
+                                    class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ" style="background: rgb(255, 255, 255);"><span
+                                      class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34" height="34" decoding="async"
+                                        data-nimg="1"
+                                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0726/053e456824d746dba0882b5a855597b1.png"
+                                        style="color: transparent;"></span>포토플레이 Premium</button><button type="button"
+                                    class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ" style="background: rgb(255, 255, 255);"><span
+                                      class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34" height="34" decoding="async"
+                                        data-nimg="1"
+                                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0726/5a9972257b814cea91fe54f27a0b23d0.png"
+                                        style="color: transparent;"></span>포토플레이 Basic</button></div>
+                              </div>
+                            </div> -->
+
+                            <section>
+                              
+                            </section>
+                            <section class="bgsec">
+                              <img src="./assets/img/sec01/bg.jpg" alt="">
+                            </section>
+                            <section></section>
+                
+ <section class="sc-banner membership">
+  <a href="#">
+      <h2>안다르 멤버십</h2>
+      <p>안다르 멤버만을 위한<br>등급별로 늘어나는 혜택을 확인해 보세요.</p>
+      <span class="more">자세히 보기</span>
+  </a>
+</section>
+
+<section class="sc-banner store">
+  <a href="#">
+      <h2>안다르 오프라인 스토어 안내</h2>
+      <p>전국 백화점과 아울렛에서 안다르 제품을 경험하세요.<br>안다르만의 스토어 멤버십을 통해<br>특별한 혜택도 함께 누려보세요. </p>
+      <span class="more">자세히 보기</span>
+  </a>
+</section>
+</div>
+                    <!-- 최종종 -->
+                  </div>
+                  <div class="sub-tab" id="subtab2">서브 2번 콘텐츠 (리뷰)</div>
+                  <div class="sub-tab" id="subtab3">서브 3번 콘텐츠 (추천)</div>
+                </div>
+              </div>
+
+
+
+                
+
+              <div class="tab" id="tab2">2번 콘텐츠 (이벤트/혜택)
+
+
+
+
+
+
+
+
+
+                아녀안
+                니ㅏㅇㅇㅇ
+                ㅇ
+                ㅇ
+                ㅇ
+                ㅇ
+
+                ㅇㅇ
+              </div>
+              <div class="tab" id="tab3">
+                
+                3번 콘텐츠 (액티비티)
+              <img src="./assets/img/sec01/img00.jpg" alt="">
+              
+              
+              </div>
+
+
+              <div class="tab" id="tab4">4번 콘텐츠 (전시)</div>
+              <div class="tab" id="tab5">5번 콘텐츠 (체험)</div>
+              <div class="tab" id="tab6">6번 콘텐츠 (기타)</div>
+            </section>
+
+            <!-- <section class="sc-search">
+              <div>
+                <h2>무엇을 찾고 계신가요?</h2>
+              </div>
+
+            </section>
+
+            <div class="card-layout">
+              <h2 class="component-title">
+                <button type="button" class="title-link">
+                  <span class="title-text" style="color: rgb(18, 18, 18);">무엇을 찾고 계신가요?</span>
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path aria-hidden="true" d="M5 2L10 7L5 12" stroke="#121212" stroke-width="1.8" stroke-linecap="round"></path>
+                  </svg>
+                </button>
+              </h2>
+              <div class="mainSearch_container__lVGl1">
+                <div class="mainSearch_searchArea__V_wcJ">
+                  <input placeholder="" class="mainSearch_mainSearchInput__mv3a4" ria-label="검색어" maxlength="30" type="text" value="">
+                  <div>
+                    <button type="button" class="mainSearch_searchBanner__xyb97 mainSearch_active__n6z6_">
+                      <img alt="" loading="lazy" width="160" height="100" decoding="async" data-nimg="1" src="https://adimg.cgv.co.kr/images/202508/nobody2/160x100.png" style="color: transparent;"><span><b
+                          class="mainSearch_defaultKeyword__1483q">노바디2</b>를 검색해보세요</span></button><button type="button"
+                      class="mainSearch_srhBtn__sG3t9">
+                      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g aria-hidden="true">
+                          <circle cx="8.90039" cy="8.90039" r="7" stroke="#242424" stroke-width="1.8"></circle>
+                          <path d="M13.8496 13.8496L17.7387 17.7387" stroke="#242424" stroke-width="1.8" stroke-linecap="round">
+                          </path>
+                        </g>
+                        <defs aria-hidden="true">
+                          <clipPath>
+                            <rect width="20" height="20" fill="white"></rect>
+                          </clipPath>
+                        </defs>
+                      </svg><span class="voice-only">검색하기</span></button></div>
+                </div>
+                <div class="mainSearch_buttonArea__qy6jH">
+                  <button type="button" class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ"
+                    style="background: rgb(255, 238, 83);"><span class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34"
+                        height="34" decoding="async" data-nimg="1"
+                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0707/468076e7668244c5ac7c9e3e87860923.png"
+                        style="color: transparent;"></span>팝콘주문</button>
+                   <button type="button" class="mainSearch_searchBtn__iCaDr "
+                    style="background: rgb(255, 194, 175);">VIP라운지</button><button type="button"
+                    class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ" style="background: rgb(255, 194, 175);"><span
+                      class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34" height="34" decoding="async"
+                        data-nimg="1"
+                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0709/bcc68c4ea5a24bfd93a0f099832dcf21.png"
+                        style="color: transparent;"></span>경품 이벤트 </button><button type="button"
+                    class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ" style="background: rgb(255, 255, 255);"><span
+                      class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34" height="34" decoding="async"
+                        data-nimg="1"
+                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0726/053e456824d746dba0882b5a855597b1.png"
+                        style="color: transparent;"></span>포토플레이 Premium</button><button type="button"
+                    class="mainSearch_searchBtn__iCaDr mainSearch_withImg__MI5eZ" style="background: rgb(255, 255, 255);"><span
+                      class="mainSearch_iconWrap__25e65"><img alt="" loading="lazy" width="34" height="34" decoding="async"
+                        data-nimg="1"
+                        src="https://cdn.cgv.co.kr/cgvpomscontent/ips/swrd/2025/0726/5a9972257b814cea91fe54f27a0b23d0.png"
+                        style="color: transparent;"></span>포토플레이 Basic</button></div>
+              </div>
+            </div> -->
+        
+     
+          <!-- 하단 네비게이션 -->
+          <div class="bottom-nav">
+            <ul>
+              <li class="active">
+                <a href="#">
+                  <span class="icon">🏠</span>
+                  <span class="text">홈</span>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <span class="icon">💬</span>
+                  <span class="text">씨네톡</span>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <span class="icon">🎟️</span>
+                  <span class="text">예매/예약</span>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <span class="icon">🍿</span>
+                  <span class="text">매점</span>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <span class="icon">🔍</span>
+                  <span class="text">더보기</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        
+        
+        </main>
+        <footer class="footer"></footer>
+
+
+</body>
+</html>
+
+
+

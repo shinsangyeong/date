@@ -1,0 +1,76 @@
+@import url('./fonts.css');
+@import url('./reset.css');
+@import url('./common.css');
+/* .swiper-slide{
+    width: auto;
+} */
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5px !important;
+}
+.header.hide{
+    transform: translateY(-48px);
+}
+.header {
+    transition: transform .25s ease;
+  }
+
+.header-inner{
+    width: 100%;
+}
+.header-inner.hide {
+    transform: translateY(-48px);
+  }
+.header-inner .top{
+    width: 100%;
+    height: 48px;
+    line-height: 48px;
+    display: flex;
+    justify-content: space-between;
+}
+.header-inner .bottom{
+    display: flex;
+    padding: 16px 5px 0;
+}
+.header-inner .logo{
+    display: flex;
+    align-items: center;
+    
+}
+.header-inner .logo a{
+    display: block;
+    width: 68px;
+    height: 32px;
+    margin-left: 8px;
+}
+.header-inner .top .btn-icon{
+    display: flex;
+    align-items: center;
+
+}
+.header-inner .top .btn-icon .btn{
+    padding: 10px;
+}
+.inner .btn-icon .btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    position: relative;
+    margin-right: 10px
+
+
+}
+.tab-menu-fixed {
+    position: fixed;
+    top: 0; /* 헤더가 사라진 뒤 상단부터 */
+    left: 0;
+    width: 100%;
+    background: #fff; /* 배경색 추가 (내용 가려지지 않도록) */
+    z-index: 1000; /* 헤더보다 위로 오도록 */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* 선택 사항 */
+  }
+  
