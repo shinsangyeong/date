@@ -41,9 +41,9 @@
 }
 .header-inner .logo a{
     display: block;
-    width: 68px;
-    height: 32px;
+    font-family: 'Monoton';
     margin-left: 8px;
+    font-size: 30px;
 }
 .header-inner .top .btn-icon{
     display: flex;
